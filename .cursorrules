@@ -1,0 +1,18 @@
+Frontend rules (Next.js App Router / TypeScript / Tailwind / Supabase):
+1) Use App Router conventions: server components by default, client components only when needed.
+2) Keep UI components in src/components and page routes in src/app.
+3) Use Tailwind for styling; avoid random inline styles unless tiny.
+4) API routes are in src/app/api - these replace the old Spring Boot backend.
+5) Supabase:
+   - Use @supabase/supabase-js
+   - Keys come from .env.local
+   - Never commit secrets.
+6) Keep types strict. No "any" unless unavoidable.
+7) Prefer small, reusable components: table, filters, form controls.
+8) For API calls: put wrappers in src/lib/api.ts; do not scatter fetch calls everywhere.
+9) Make minimal, safe changes. Do not refactor unrelated code.
+10) Keep API contracts stable (query params, endpoint paths, response formats).
+
+
+
+
